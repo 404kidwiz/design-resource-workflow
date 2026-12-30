@@ -6,7 +6,8 @@ on:
 
 jobs:
   test:
-    runs-on: ${{ matrix.os }}
+    # Python 3.9 has no Linux build for Ubuntu 26.04 in actions/setup-python.
+    runs-on: ${{ matrix.os == 'ubuntu-latest' && matrix.python-version == '3.9' && 'ubuntu-24.04' || matrix.os }}
     strategy:
       fail-fast: false
       matrix:
