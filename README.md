@@ -1,6 +1,17 @@
-# Design Resource Workflow
+<a name="design-resource-workflow"></a>![Design Resource Workflow — A fan of reference swatches lines up with the blocks on a page mockup.](assets/skill-cover.png)
 
-A portable Agent Skill that helps coding assistants choose from [40 design resources](references/catalog.md), turn a reference into a project-specific brief, implement only the required components, and verify the result. Based on [this X post](https://x.com/himanshubuildss/status/2107877395348996471), with categorization and safeguards added here. The catalog contains links, not scraped content or 40 globally installed packages.
+**Design Resource Workflow turns a design reference into a short brief, a component plan and checks for the finished interface.**
+
+[macOS or Linux](#install-macos--linux) · [Windows](#install-windows-powershell) · [Catalog](references/catalog.md)
+
+<details>
+<summary><strong>Try a design brief</strong></summary>
+
+Pick one reference for a dense settings screen. Explain which layout idea fits our project, what to leave out and how to check the result on a phone.
+
+</details>
+
+The [catalog](references/catalog.md) organizes 40 design resources from [the original post](https://x.com/himanshubuildss/status/2107877395348996471). It links to the sources and adds guidance for choosing a reference. You install one skill, and the resources stay on their original sites.
 
 ## Install (macOS / Linux)
 
